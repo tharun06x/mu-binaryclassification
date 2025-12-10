@@ -67,9 +67,9 @@ A simple **Logistic Regression** model was used as the baseline classifier.
 
 The model estimates:
 
-\[
-P(\text{churn}=1) = \\frac{1}{1 + e^{-(β_0 + β_1x_1 + β_2x_2 + ... + β_nx_n)}}
-\]
+$$
+P(\text{churn}=1)=\frac{1}{1 + e^{-(\beta_0 + \beta_1 x_1 + \beta_2 x_2 + ... + \beta_n x_n)}}
+$$
 
 ---
 Conclusion
@@ -77,13 +77,8 @@ Conclusion
 The Logistic Regression model provides a reasonable baseline, but due to weak linear relationships in the dataset, its performance is naturally limited.
 
 Models that usually work better on this type of non-linear data include:
-
-Random Forest
-
-XGBoost
-
-Gradient Boosting
-
-CatBoost
-
+- Random Forest
+- XGBoost
+- Gradient Boosting
+- CatBoost
 These can capture complex patterns that simple linear models cannot.
